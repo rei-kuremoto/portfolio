@@ -3,18 +3,18 @@
 // To reorder, move lines up or down. Every work needs to be listed here to show up.
 export const worksOrder = [
   'version3', //                VERSION #3
-  'version2', //                VERSION #2
-  'diversity-report', //        Report Design
-  'new-grad-events', //         Event Graphic
-  'digital-ads', //             Banner Design
-  'hakko', //                   HAKKO
   'service-site', //            Service Site
-  'photography', //             Photography
+  'diversity-report', //        Report Design
+  'digital-ads', //             Banner Design
   'data-analytics-research', // Data Analysis Dashboard
+  'hakko', //                   HAKKO
   'unified-admin', //           Onboarding & New Dashboard
   'data-analytics-launch', //   Data Analysis
+  'new-grad-events', //         Event Graphic
+  'version2', //                VERSION #2
   'brand-app', //               Branded App
   'data-visualization', //      Data Visualisation
   'pos-reservation', //         Service POS
   'loyalty-program', //         Loyalty Program
+  'photography', //             Photography
 ]
